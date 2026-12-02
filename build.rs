@@ -76,7 +76,6 @@ fn main() {
             let new_path =
                 format!("{xcode_path}/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx");
             println!("cargo:rustc-link-search=native={new_path}");
-            println!("cargo:rustc-link-arg=-Wl,-rpath,{new_path}");
         }
     }
 }
